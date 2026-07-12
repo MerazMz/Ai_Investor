@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FAF6F0;      /* Warm Beige Sand */
+  --foreground: #1A1A1A;      /* Off-Black */
+  --card-bg: #FCFBF9;         /* Off-White */
+  --card-border: #E8E3DA;     /* Soft Beige Border */
+  --accent: #8C7853;          /* Warm Gold/Brown */
+  --accent-light: #F1ECE3;    /* Very Light Accent Beige */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card-bg: var(--card-bg);
+  --color-card-border: var(--card-border);
+  --color-accent-brand: var(--accent);
+  --color-accent-brand-light: var(--accent-light);
+  --font-sans: var(--font-outfit), var(--font-geist-sans), sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Custom scrollbar and utilities for the beige editorial layout */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
